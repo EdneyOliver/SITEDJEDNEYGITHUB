@@ -123,6 +123,13 @@ export const DJ_PACKAGES = [
 
 export const YOUTUBE_SHORTS: YouTubeShortItem[] = [
   {
+    id: "y-fjtxXj8Xo",
+    title: "Sábado, 22 de novembro, foi dia de celebrar o amor de Cleverton e Victoria! 🥂❤️",
+    thumbnailUrl: "https://i.ytimg.com/vi/y-fjtxXj8Xo/maxresdefault.jpg",
+    youtubeUrl: "https://www.youtube.com/shorts/y-fjtxXj8Xo",
+    pubDate: "2026-11-23 12:00:00"
+  },
+  {
     id: "H21k9nmkyDM",
     title: "No dia 7 de novembro, foi dia de celebrar os 15 anos da Luíza! 🎉",
     thumbnailUrl: "https://i.ytimg.com/vi/H21k9nmkyDM/maxresdefault.jpg",
