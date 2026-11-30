@@ -123,6 +123,13 @@ export const DJ_PACKAGES = [
 
 export const YOUTUBE_SHORTS: YouTubeShortItem[] = [
   {
+    id: "R5s908Ks3i8",
+    title: "🎧 Sua festa merece uma trilha sonora especial!",
+    thumbnailUrl: "https://i.ytimg.com/vi/R5s908Ks3i8/maxresdefault.jpg",
+    youtubeUrl: "https://www.youtube.com/shorts/R5s908Ks3i8",
+    pubDate: "2026-11-30 14:00:00"
+  },
+  {
     id: "Ja2B0bb8gI8",
     title: "Mais uma noite de muita música, energia e diversão! 🎧🔥",
     thumbnailUrl: "https://i.ytimg.com/vi/Ja2B0bb8gI8/maxresdefault.jpg",
