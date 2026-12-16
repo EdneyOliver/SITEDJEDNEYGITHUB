@@ -123,6 +123,27 @@ export const DJ_PACKAGES = [
 
 export const YOUTUBE_SHORTS: YouTubeShortItem[] = [
   {
+    id: "H_ECZpWZr2k",
+    title: "No dia 12 de dezembro, tive a alegria de fazer parte de um momento muito especial",
+    thumbnailUrl: "https://i.ytimg.com/vi/H_ECZpWZr2k/maxresdefault.jpg",
+    youtubeUrl: "https://www.youtube.com/shorts/H_ECZpWZr2k",
+    pubDate: "2026-12-14 23:28:05"
+  },
+  {
+    id: "p7o39pyLyKI",
+    title: "Confraternização da @casa.cambui",
+    thumbnailUrl: "https://i.ytimg.com/vi/p7o39pyLyKI/maxresdefault.jpg",
+    youtubeUrl: "https://www.youtube.com/shorts/p7o39pyLyKI",
+    pubDate: "2026-12-09 21:23:57"
+  },
+  {
+    id: "hPbfq-rcwmQ",
+    title: "Sábado dia 05/12/26 foi dia de levar música, alegria e diversão para mais um evento corporativo! 🎧",
+    thumbnailUrl: "https://i.ytimg.com/vi/hPbfq-rcwmQ/maxresdefault.jpg",
+    youtubeUrl: "https://www.youtube.com/shorts/hPbfq-rcwmQ",
+    pubDate: "2026-12-09 13:08:43"
+  },
+  {
     id: "R5s908Ks3i8",
     title: "🎧 Sua festa merece uma trilha sonora especial!",
     thumbnailUrl: "https://i.ytimg.com/vi/R5s908Ks3i8/maxresdefault.jpg",
