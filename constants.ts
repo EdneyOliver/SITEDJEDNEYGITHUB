@@ -123,6 +123,13 @@ export const DJ_PACKAGES = [
 
 export const YOUTUBE_SHORTS: YouTubeShortItem[] = [
   {
+    id: "trYSsi1FJ1Y",
+    title: "Sábado, 19/12, foi dia de celebrar o amor e viver momentos especiais! ❤️",
+    thumbnailUrl: "https://i.ytimg.com/vi/trYSsi1FJ1Y/maxresdefault.jpg",
+    youtubeUrl: "https://www.youtube.com/shorts/trYSsi1FJ1Y",
+    pubDate: "2026-12-22 17:15:24"
+  },
+  {
     id: "H_ECZpWZr2k",
     title: "No dia 12 de dezembro, tive a alegria de fazer parte de um momento muito especial",
     thumbnailUrl: "https://i.ytimg.com/vi/H_ECZpWZr2k/maxresdefault.jpg",
