@@ -123,6 +123,13 @@ export const DJ_PACKAGES = [
 
 export const YOUTUBE_SHORTS: YouTubeShortItem[] = [
   {
+    id: "redH6XGdX7M",
+    title: "2026 está chegando ao fim, e que ano especial foi esse!",
+    thumbnailUrl: "https://i.ytimg.com/vi/redH6XGdX7M/maxresdefault.jpg",
+    youtubeUrl: "https://www.youtube.com/shorts/redH6XGdX7M",
+    pubDate: "2026-12-23 12:00:00"
+  },
+  {
     id: "trYSsi1FJ1Y",
     title: "Sábado, 19/12, foi dia de celebrar o amor e viver momentos especiais! ❤️",
     thumbnailUrl: "https://i.ytimg.com/vi/trYSsi1FJ1Y/maxresdefault.jpg",
